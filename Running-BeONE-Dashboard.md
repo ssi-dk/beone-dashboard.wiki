@@ -25,7 +25,7 @@ In the terminal window, type:
     ```
     npm start
     ```
-
+The dashboard should automatically open as http://localhost:3000/ in your default browser (it might take a while before it appears).
 # How to open files in the dashboard
 
 To see data in the dashboard you must open a tree file (\*.nwk) and some
