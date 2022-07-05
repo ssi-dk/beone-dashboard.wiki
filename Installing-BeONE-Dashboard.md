@@ -100,18 +100,6 @@ access. \<node_folder\> is the folder that contains the file node.exe.
     <http://localhost:3000> in your default browser (it might take a while
     before it appears).
 
-# Running the dashboard again later
-
-After install you can run the dashboard again following these step:
-
--   Make sure you have the PATH environment variable setup according to
-    the instructions above
--   In a terminal window, `cd` to the directory that contains the
-    dashboard
--   In the terminal window, type `git pull` to download the newest version of the dashboard.
--   In the terminal window, type `npm install` to update the packages to the newest version.
--   In the terminal window, type `npm start` to start the dashboard.
-
 # A note about Windows file and folder names
 
 You *must* type all Windows path elements with correct casing (e. g.:
