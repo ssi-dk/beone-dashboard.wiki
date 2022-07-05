@@ -32,8 +32,7 @@ In the terminal window, type:
 ```
 git --version
 ```
-If you don't have Git installed already, download it from <http://git-scm.com> and follow the installation instructions.
-#### [See the official install Git instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) 
+If you don't have Git installed already, download it from <http://git-scm.com> and follow the installation instructions. [See the official install Git instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) 
 
 ### Clone the BeONE Dashboard GitHub repository
 
@@ -48,8 +47,7 @@ In the terminal window, type:
 ```
 node --version
 ```
-If you don't have Node.js installed already, download it from <https://nodejs.org/en/download/> and follow the installation instructions.
-#### [See the official install Node.js instructions](https://nodejs.dev/learn/how-to-install-nodejs) 
+If you don't have Node.js installed already, download it from <https://nodejs.org/en/download/> and follow the installation instructions. [See the official install Node.js instructions](https://nodejs.dev/learn/how-to-install-nodejs) 
 Download the Windows Binary (.zip) package, the macOS Binary (.tar.gz) package, or
 the Linux Binaries (x64) package depending on tour operating system. 
 Extract the content to a folder somewhere on your computer (but not the same as the folder containing the dashboard).
