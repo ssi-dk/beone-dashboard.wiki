@@ -1,6 +1,6 @@
 # BeONE Dashboard
-## Overview for BeONE Dashboard 1.0
-TODO
+## Overview for BeONE Dashboard v.0.1.
+This software is an effort to create an integrated surveillance dashboard in which molecular and epidemiological data for foodborne pathogens can be interactively analysed, visualised and interpreted by the relevant experts across disciplines and sectors.
 
 ## Installation
 BeONE Dashboard requires Git and Node.js
