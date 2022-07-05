@@ -1,4 +1,4 @@
-# Running the dashboard
+# How to run the dashboard
 
 After install you can run the dashboard again following these steps.
 
