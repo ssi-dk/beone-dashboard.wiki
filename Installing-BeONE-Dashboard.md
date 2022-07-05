@@ -107,12 +107,5 @@ You *must* type all Windows path elements with correct casing (e. g.:
 errors will result in error messages from Node, for instance starting
 with \'ERROR in Plugin \"react\" was conflicted between\...\'.
 
-# Opening files in the dashboard
-
-To see data in the dashboard you must open a tree file (\*.nwk) and some
-BeONE JSON files (\*.json) from inside the dashboard. For testing you
-can use the test files provided in the test_data folder. For the JSON
-files you can select more than one file at a time.
-
 ## Email
 If you are still having trouble installing BeONE Dashboard or have any questions let us know by emailing us at [FIGL@ssi.dk](mailto:FIGL@ssi.dk)
