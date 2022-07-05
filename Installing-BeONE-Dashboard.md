@@ -1,9 +1,8 @@
 # Installation
 
-The BeONE DashBoard (standalone sdition) depends on the Node.js platform and
-related software packages. It runs inside a browser and can run on both Windows,
-MacOS, and Linux desktop computers. It is tested with Google Chrome and Mozilla
-Firefox in recent versions.
+The BeONE DashBoard (standalone edition) depends on Git and Node.js.
+It runs inside a browser (Google Chrome or Mozilla) and can run on both Windows,
+MacOS, and Linux desktop computers.
 
 ## Main installation steps
 
@@ -11,9 +10,9 @@ Regardless of which of the above mentioned operating systems you use,
 the installation procedure is roughly the same and includes these major
 steps:
 
--   Install Git
--   Clone the BeONE Dashboard GitHub repository
--   Install Node.js
+-   Install [Git](https://git-scm.com/)
+-   Clone the [BeONE Dashboard GitHub repository](https://github.com/ssi-dk/beone-dashboard)
+-   Install [Node.js](https://nodejs.org/en/)
 -   Modify the PATH environment variable
 -   Install dependency packages
 -   Start Node.js in the folder where you cloned BeONE Dashboard
@@ -29,6 +28,9 @@ Node.js using that package manager. The dashboard is tested with Node.js version
 ## Detailed installation instructions
 
 ### Install Git
+#### [See the official install Git instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) 
+
+or
 
 If you don't have Git installed already, download it from
 <http://git-scm.com> and follow the installation instructions.
@@ -41,6 +43,9 @@ with the SSH protocol does not work for you, use the HTTPS protocol for
 cloning. It doesn't matter which protocol you use.
 
 ### Install Node.js
+#### [See the official install Node.js instructions](https://nodejs.dev/learn/how-to-install-nodejs) 
+
+or
 
 Go to <https://nodejs.org/en/download/> in a browser. Download the
 Windows Binary (.zip) package, the macOS Binary (.tar.gz) package, or
@@ -122,3 +127,6 @@ To see data in the dashboard you must open a tree file (\*.nwk) and some
 BeONE JSON files (\*.json) from inside the dashboard. For testing you
 can use the test files provided in the test_data folder. For the JSON
 files you can select more than one file at a time.
+
+## Email
+If you are still having trouble installing BeONE Dashboard or have any questions let us know by emailing us at [FIGL@ssi.dk](mailto:FIGL@ssi.dk)
