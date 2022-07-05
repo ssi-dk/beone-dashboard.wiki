@@ -15,7 +15,6 @@ steps:
 -   Install [Node.js](https://nodejs.org/en/)
 -   Modify the PATH environment variable
 -   Install dependency packages
--   Start Node.js in the folder where you cloned BeONE Dashboard
 
 The installation procedure described here does not require that you have
 admin access to your computer. If you do have admin access you might
@@ -28,12 +27,13 @@ Node.js using that package manager. The dashboard is tested with Node.js version
 ## Detailed installation instructions
 
 ### Install Git
+Check if you have Git installed in your system.\
+In the terminal window, type:
+```
+git --version
+```
+If you don't have Git installed already, download it from <http://git-scm.com> and follow the installation instructions.
 #### [See the official install Git instructions](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) 
-
-or
-
-If you don't have Git installed already, download it from
-<http://git-scm.com> and follow the installation instructions.
 
 ### Clone the BeONE Dashboard GitHub repository
 
@@ -43,18 +43,18 @@ with the SSH protocol does not work for you, use the HTTPS protocol for
 cloning. It doesn't matter which protocol you use.
 
 ### Install Node.js
+Check if you have Node.js installed in your system.\
+In the terminal window, type:
+```
+node --version
+```
+If you don't have Node.js installed already, download it from <https://nodejs.org/en/download/> and follow the installation instructions.
 #### [See the official install Node.js instructions](https://nodejs.dev/learn/how-to-install-nodejs) 
-
-or
-
-Go to <https://nodejs.org/en/download/> in a browser. Download the
-Windows Binary (.zip) package, the macOS Binary (.tar.gz) package, or
-the Linux Binaries (x64) package depending on tour operating system.
-Extract the content to a folder somewhere on your computer (but not the
-same as the folder containing the dashboard).
+Download the Windows Binary (.zip) package, the macOS Binary (.tar.gz) package, or
+the Linux Binaries (x64) package depending on tour operating system. 
+Extract the content to a folder somewhere on your computer (but not the same as the folder containing the dashboard).
 
 ### Modify the PATH environment variable
-
 The PATH environment variable must be modified to include the path where
 the Node.js command executable is installed.
 
@@ -83,22 +83,13 @@ access. \<node_folder\> is the folder that contains the file node.exe.
     steps.
 
 ### Install dependency packages
-
--   In the terminal window, type (this step might or might not be necessary.):
+This will install a number of libraries in a subfolder named node_modules.
+-   In the terminal window, type:
     ```
     cd <dashboard_folder>
     npm config set registry http://registry.npmjs.org
     npm install
     ```
-    This will install a number of libraries in
-    a subfolder named node_modules.
--   When the install has finished, type
-    ```
-    npm start
-    ```
-    The dashboard should automatically open as
-    <http://localhost:3000> in your default browser (it might take a while
-    before it appears).
 
 # A note about Windows file and folder names
 
@@ -106,6 +97,9 @@ You *must* type all Windows path elements with correct casing (e. g.:
 \'Users\', not \'users\'). Node does not accept incorrect casing. Casing
 errors will result in error messages from Node, for instance starting
 with \'ERROR in Plugin \"react\" was conflicted between\...\'.
+
+# Test your installation
+[Test your installation](https://github.com/ssi-dk/beone-dashboard/wiki/Test-your-installation)
 
 ## Email
 If you are still having trouble installing BeONE Dashboard or have any questions let us know by emailing us at [FIGL@ssi.dk](mailto:FIGL@ssi.dk)
