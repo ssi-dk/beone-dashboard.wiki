@@ -86,10 +86,8 @@ access. \<node_folder\> is the folder that contains the file node.exe.
 
 -   In the terminal window, type (this step might or might not be necessary.):
     ```
+    cd <dashboard_folder>
     npm config set registry http://registry.npmjs.org
-    ```
--   Next, type:
-    ```
     npm install
     ```
     This will install a number of libraries in
